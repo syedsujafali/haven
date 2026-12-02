@@ -51,12 +51,6 @@ export type HeroSlide = {
 /** Mixed exterior & interior slides for the Hero auto-slider. */
 export const heroSlides: HeroSlide[] = [
   {
-    src: hero,
-    alt: "Timber pergola project by Haven Construction overlooking the mountains",
-    position: "50% 40%",
-    transition: "ken-burns-in",
-  },
-  {
     src: int01,
     alt: "Custom interior craftsmanship by Haven Construction",
     position: "50% 50%",
